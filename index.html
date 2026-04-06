@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App UI</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 350px;
+        }
+
+        .weather-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        .search-box button {
+            padding: 8px 12px;
+            border: none;
+            background: #4facfe;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .search-box button:hover {
+            background: #007bff;
+        }
+
+        .weather-info h3 {
+            margin-bottom: 10px;
+        }
+
+        .temp {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .desc {
+            font-size: 18px;
+            color: #555;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="weather-card">
+
+        <h2>🌤 Weather App</h2>
+
+        <!-- Search -->
+        <div class="search-box">
+            <input type="text" placeholder="Enter city name">
+            <button>Search</button>
+        </div>
+
+        <!-- Weather Info -->
+        <div class="weather-info">
+            <h3>City Name</h3>
+            <p class="temp">25°C</p>
+            <p class="desc">Sunny</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
